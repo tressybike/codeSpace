@@ -24,25 +24,30 @@
   <nav class="nav">
     <h2 class="logo">TTSET GLOBAL</h2>
 
-    <ul>
+    <ul class="nav-links">
       <li><a href="#services">Services</a></li>
       <li><a href="#training">Training</a></li>
       <li><a href="#internships">Internships</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+
+    <div class="hamburger">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
   </nav>
 </header>
 
 <!-- HERO -->
 <section class="hero">
   <div class="hero-content">
-    <h1>Driving Innovation Through <span class="intel">Intelligence</span></h1>
-    <p>Your global partner for AI, Cyber Security, and Professional Tech Development.</p>
+    <h1>Empowering Businesses Through <span class="intel">Intelligent</span> Technology</h1>
+    <p>Your trusted partner for cutting-edge AI, cybersecurity, and digital transformation solutions that drive measurable results.</p>
 
     <div class="buttons">
-      <a href="#contact" class="btn primary">Contact Us</a>
-      <a href="#internships" class="btn">Apply for Internship</a>
-      <a href="#training" class="btn">Enroll for Training</a>
+      <a href="#contact" class="btn primary">Get Started</a>
+      <a href="#services" class="btn">Our Services</a>
     </div>
   </div>
 </section>
@@ -54,32 +59,32 @@
   <div class="grid">
     <div class="card">
       <h3>Digital Marketing</h3>
-      <p>Advanced SEO, PPC, and data-driven advertising strategies.</p>
+      <p>Strategic SEO, PPC campaigns, and data-driven marketing solutions that increase visibility and drive conversions for your business.</p>
     </div>
 
     <div class="card">
       <h3>Graphic Design</h3>
-      <p>Creative visual identities and high-impact UI/UX designs.</p>
+      <p>Professional branding, UI/UX design, and visual communication solutions that create lasting impressions and enhance user experience.</p>
     </div>
 
     <div class="card">
-      <h3>BI & Data Analytics</h3>
-      <p>Transforming raw data into actionable business intelligence.</p>
+      <h3>Business Intelligence</h3>
+      <p>Advanced analytics, data visualization, and reporting solutions that transform raw data into actionable business insights.</p>
     </div>
 
     <div class="card">
       <h3>Cyber Security</h3>
-      <p>Enterprise-grade threat protection and vulnerability assessment.</p>
+      <p>Comprehensive threat assessment, security audits, and protection strategies to safeguard your digital assets and infrastructure.</p>
     </div>
 
     <div class="card">
       <h3>AI & Machine Learning</h3>
-      <p>Custom neural networks and automation solutions.</p>
+      <p>Custom AI solutions, predictive analytics, and automation systems designed to optimize operations and drive innovation.</p>
     </div>
 
     <div class="card">
       <h3>Full Stack Development</h3>
-      <p>Scalable web and mobile applications built for performance.</p>
+      <p>End-to-end web and mobile application development with modern technologies, ensuring scalability, security, and performance.</p>
     </div>
   </div>
 </section>
@@ -126,23 +131,32 @@
 <section id="internships" class="section">
   <h2>Global Internship Programs</h2>
   <form action="https://formspree.io/f/xeelqoaw" method="POST" class="lead-form">
+    <input type="hidden" name="lead_type" value="Internship Application">
+    <input type="hidden" name="_subject" value="New Internship Application - TTSET GLOBAL">
 
-                <input type="hidden" name="lead_type" value="Internship Application">
-                <input type="hidden" name="_subject" value="New Internship Application - TTSET GLOBAL">
+    <div class="form-row">
+      <label for="internship-name">Full Name</label>
+      <input id="internship-name" type="text" name="name" placeholder="Your full name" required>
+    </div>
 
-                <input type="text" name="name" placeholder="Full Name" required="">
-                <input type="email" name="email" placeholder="Email Address" required="">
+    <div class="form-row">
+      <label for="internship-email">Email Address</label>
+      <input id="internship-email" type="email" name="email" placeholder="you@example.com" required>
+    </div>
 
-                <select name="internship_type" required="">
-<option value="student">Student Track</option>
-<option value="professional">Professional Track</option>
-</select>
+    <div class="form-row">
+      <label for="internship-type">Internship Track</label>
+      <select id="internship-type" name="internship_type" required>
+        <option value="">Select Track...</option>
+        <option value="student">Student Track</option>
+        <option value="professional">Professional Track</option>
+      </select>
+    </div>
 
-                <button type="submit" class="btn primary">
-Apply Now
-</button>
-            </form>
-  
+    <div class="form-actions">
+      <button type="submit" class="btn primary">Apply Now</button>
+    </div>
+  </form>
 </section>
 
 <!-- CONTACT -->
@@ -173,29 +187,33 @@ Apply Now
           <option value="bi">Business Intelligence</option>
         </select>
       </div>
-
+    
       <div class="form-row form-full">
         <label for="contact-message">Message</label>
         <textarea id="contact-message" name="message" rows="5" placeholder="How can we help?"></textarea>
       </div>
     </div>
-
-    <div class="form-actions">
-      <button type="submit" class="btn primary">Send Message</button>
+    <h3>TTSET GLOBAL LTD</h3>
+    <p>Leading the digital transformation era with innovative technology solutions.</p>
+    <div style="margin: 20px 0;">
+      <p><strong>Contact Information</strong></p>
+      <p>Email: tressybike@gmail.com</p>
+      <p>Phone: +237 659 76 50 80</p>
     </div>
-  </form>
+    <p style="font-size: 0.9rem; opacity: 0.8;">© 2026 TTSET Global Ltd. All rights reserved.</p>
+  </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <h3>TTSET GLOBAL LTD</h3>
   <p>Leading the digital transformation era.</p>
-  <p>Email: info@ttsetglobal.com</p>
-  <p>Phone: +237 652 223 725</p>
-  <p>© 2026 TTSET GLOBAL LTD</p>
+  <p>Email: tressybike@gmail.com</p>
+  <p>Phone: +237 659 76 50 80</p>
+  <p>© 2026 code space</p>
 </footer>
 
-<script src="script.js"></script>
+<script src="ttset.js"></script>
 
 </body>
 </html>
